@@ -1,0 +1,414 @@
+[
+ {
+  "page": "/ai-at-the-core",
+  "forms": [
+   "wpforms:256329",
+   "wpforms:290558",
+   "wpforms:290474",
+   "wpforms:290463",
+   "wpforms:290454",
+   "wpforms:290447",
+   "wpforms:290436",
+   "wpforms:290416",
+   "wpforms:289342",
+   "wpforms:287061",
+   "wpforms:287063",
+   "wpforms:287065",
+   "wpforms:287067",
+   "wpforms:287069",
+   "wpforms:287071",
+   "wpforms:258081",
+   "wpforms:255215",
+   "wpforms:253160",
+   "wpforms:252501",
+   "wpforms:252348",
+   "wpforms:252153",
+   "wpforms:250897",
+   "wpforms:70348",
+   "wpforms:70058",
+   "wpforms:253857",
+   "wpforms:69701",
+   "wpforms:256353",
+   "cf7:43671",
+   "cf7:35529",
+   "cf7:34965",
+   "wpforms:291590"
+  ]
+ },
+ {
+  "page": "/the-banking-edge/cx-framework-for-wealth-management",
+  "forms": [
+   "cf7:55301",
+   "cf7:55300",
+   "cf7:55299",
+   "wpforms:70091",
+   "wpforms:70097"
+  ]
+ },
+ {
+  "page": "/ai-banking-operations-transformation",
+  "forms": [
+   "wpforms:287057"
+  ]
+ },
+ {
+  "page": "/ai-tech-transformation-services",
+  "forms": [
+   "wpforms:287059"
+  ]
+ },
+ {
+  "page": "/assurehawk-for-scoping-release-comparison",
+  "forms": [
+   "wpforms:287011"
+  ]
+ },
+ {
+  "page": "/banking",
+  "forms": [
+   "wpforms:291651"
+  ]
+ },
+ {
+  "page": "/data-for-digital-solution",
+  "forms": [
+   "wpforms:287031"
+  ]
+ },
+ {
+  "page": "/data-migration",
+  "forms": [
+   "wpforms:287023"
+  ]
+ },
+ {
+  "page": "/data-validation-automation",
+  "forms": [
+   "wpforms:290601"
+  ]
+ },
+ {
+  "page": "/intelligent-quality-engineering",
+  "forms": [
+   "wpforms:287027"
+  ]
+ },
+ {
+  "page": "/iqe-deep",
+  "forms": [
+   "wpforms:287019"
+  ]
+ },
+ {
+  "page": "/iqe-lighthouse",
+  "forms": [
+   "wpforms:287017"
+  ]
+ },
+ {
+  "page": "/iqe-mobile",
+  "forms": [
+   "wpforms:256321"
+  ]
+ },
+ {
+  "page": "/iqe-optiq",
+  "forms": [
+   "wpforms:287013"
+  ]
+ },
+ {
+  "page": "/iqe-rapidtest",
+  "forms": [
+   "wpforms:287015"
+  ]
+ },
+ {
+  "page": "/iqe-snapi",
+  "forms": [
+   "wpforms:287021"
+  ]
+ },
+ {
+  "page": "/maveric-code-integrity-assistant",
+  "forms": [
+   "wpforms:287009"
+  ]
+ },
+ {
+  "page": "/pragmatic-outcome-driven-approach",
+  "forms": [
+   "wpforms:291689"
+  ]
+ },
+ {
+  "page": "/principles-engineering-trust-for-ai-in-banking",
+  "forms": [
+   "wpforms:291707"
+  ]
+ },
+ {
+  "page": "/regulatory-compliance-landscape-study",
+  "forms": [
+   "wpforms:256355"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services",
+  "forms": [
+   "wpforms:287051"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-customer-data-management",
+  "forms": [
+   "wpforms:287041"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-implementation",
+  "forms": [
+   "wpforms:287045"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-loyalty-management",
+  "forms": [
+   "wpforms:287043"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-mobile",
+  "forms": [
+   "wpforms:287037"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-rpa",
+  "forms": [
+   "wpforms:287033"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-testing",
+  "forms": [
+   "wpforms:287039"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-ui-services",
+  "forms": [
+   "wpforms:287049"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-upgrade",
+  "forms": [
+   "wpforms:287047"
+  ]
+ },
+ {
+  "page": "/siebel-crm-services/oracle-siebel-virtual-assistants",
+  "forms": [
+   "wpforms:287035"
+  ]
+ },
+ {
+  "page": "/temenos-cob-automation",
+  "forms": [
+   "wpforms:286993"
+  ]
+ },
+ {
+  "page": "/temenos-customize-services",
+  "forms": [
+   "wpforms:287001"
+  ]
+ },
+ {
+  "page": "/temenos-implementation-services",
+  "forms": [
+   "wpforms:287005"
+  ]
+ },
+ {
+  "page": "/temenos-migration",
+  "forms": [
+   "wpforms:286997"
+  ]
+ },
+ {
+  "page": "/temenos-qe-services",
+  "forms": [
+   "wpforms:286995"
+  ]
+ },
+ {
+  "page": "/temenos-saas",
+  "forms": [
+   "wpforms:256315"
+  ]
+ },
+ {
+  "page": "/temenos-support-services",
+  "forms": [
+   "wpforms:286999"
+  ]
+ },
+ {
+  "page": "/temenos-upgrade-services",
+  "forms": [
+   "wpforms:287003"
+  ]
+ },
+ {
+  "page": "/voice-of-customer-analytics-lens",
+  "forms": [
+   "wpforms:287007"
+  ]
+ },
+ {
+  "page": "/about-us",
+  "forms": [
+   "wpforms:293742"
+  ]
+ },
+ {
+  "page": "/agent-assist-solution",
+  "forms": [
+   "wpforms:291782"
+  ]
+ },
+ {
+  "page": "/ai-centers-of-excellence-financial-services",
+  "forms": [
+   "wpforms:287055"
+  ]
+ },
+ {
+  "page": "/ai-native-sdlc-solution",
+  "forms": [
+   "wpforms:291793"
+  ]
+ },
+ {
+  "page": "/application-rationalization-modernization",
+  "forms": [
+   "wpforms:291808"
+  ]
+ },
+ {
+  "page": "/assurance",
+  "forms": [
+   "wpforms:287029"
+  ]
+ },
+ {
+  "page": "/author/eshwar",
+  "forms": [
+   "wpforms:250727"
+  ]
+ },
+ {
+  "page": "/automated-banking-test-design-solution",
+  "forms": [
+   "wpforms:291643"
+  ]
+ },
+ {
+  "page": "/customer-experience",
+  "forms": [
+   "wpforms:294578"
+  ]
+ },
+ {
+  "page": "/data-fueled-omni-channel-strategy",
+  "forms": [
+   "wpforms:289635"
+  ]
+ },
+ {
+  "page": "/dsprawl",
+  "forms": [
+   "wpforms:291760"
+  ]
+ },
+ {
+  "page": "/fraud-sight",
+  "forms": [
+   "wpforms:295262"
+  ]
+ },
+ {
+  "page": "/modern-application-management-services",
+  "forms": [
+   "wpforms:287053"
+  ]
+ },
+ {
+  "page": "/modernized-real-time-systems-ai",
+  "forms": [
+   "wpforms:294612"
+  ]
+ },
+ {
+  "page": "/re-engineering-operations-with-ai",
+  "forms": [
+   "wpforms:294632"
+  ]
+ },
+ {
+  "page": "/reach-us",
+  "forms": [
+   "wpforms:256305"
+  ]
+ },
+ {
+  "page": "/regulatory-compliance",
+  "forms": [
+   "wpforms:294641"
+  ]
+ },
+ {
+  "page": "/t-rex",
+  "forms": [
+   "wpforms:291739"
+  ]
+ },
+ {
+  "page": "/temenos-core-transformation",
+  "forms": [
+   "wpforms:256549"
+  ]
+ },
+ {
+  "page": "/brochures/accelerating-banking-transformation-maverics-services-brochure",
+  "forms": [
+   "wpforms:256313"
+  ]
+ },
+ {
+  "page": "/case-studies/2x-faster-delivery-with-it-tech-support-for-environment-management",
+  "forms": [
+   "wpforms:256307"
+  ]
+ },
+ {
+  "page": "/infographic/accelerate-to-100-psd2-compliance-in-just-12-weeks",
+  "forms": [
+   "wpforms:256331"
+  ]
+ },
+ {
+  "page": "/webinar/accelerating-temenos-transact-upgrade-webinar-recording",
+  "forms": [
+   "wpforms:256319"
+  ]
+ },
+ {
+  "page": "/whitepapers/5-factors-for-successful-digital-transformation",
+  "forms": [
+   "wpforms:289365"
+  ]
+ }
+]

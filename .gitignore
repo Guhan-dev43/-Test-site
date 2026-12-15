@@ -1,0 +1,8 @@
+node_modules/
+# Captured copy of the live site: large (about 2 GB), regenerate with tools/fetch-pages.js + tools/localize.js
+mirror/
+mirror.orig/
+# Local run state
+data/submissions.jsonl
+crawl*.log
+server.log

@@ -1,0 +1,16 @@
+{
+  "name": "maveric-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node tools/seed-db.js",
+    "db:up": "docker compose up -d --wait"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "express": "^4.19.2",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1"
+  }
+}

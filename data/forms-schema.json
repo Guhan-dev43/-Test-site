@@ -1,0 +1,4553 @@
+{
+ "cf7": {
+  "34965": {
+   "required": [
+    "contact-name",
+    "mc4wp-Email"
+   ],
+   "emails": [
+    "mc4wp-Email"
+   ],
+   "page": "/Digital-operations"
+  },
+  "35529": {
+   "required": [
+    "contact-name",
+    "mc4wp-Email"
+   ],
+   "emails": [
+    "mc4wp-Email"
+   ],
+   "page": "/Digital-operations"
+  },
+  "43671": {
+   "required": [
+    "Case-Study-Name",
+    "mc4wp-Email",
+    "Case-Study-Company"
+   ],
+   "emails": [
+    "mc4wp-Email"
+   ],
+   "page": "/Digital-operations"
+  },
+  "55299": {
+   "required": [
+    "text-name",
+    "mc4wp-Email",
+    "company",
+    "job-title",
+    "business-phone",
+    "country"
+   ],
+   "emails": [
+    "mc4wp-Email"
+   ],
+   "page": "/about-us/awards-recognition"
+  },
+  "55300": {
+   "required": [
+    "text-name",
+    "mc4wp-Email",
+    "company",
+    "job-title",
+    "business-phone",
+    "country"
+   ],
+   "emails": [
+    "mc4wp-Email"
+   ],
+   "page": "/about-us/awards-recognition"
+  },
+  "55301": {
+   "required": [
+    "text-name",
+    "mc4wp-Email",
+    "company",
+    "job-title",
+    "business-phone",
+    "country"
+   ],
+   "emails": [
+    "mc4wp-Email"
+   ],
+   "page": "/about-us/awards-recognition"
+  }
+ },
+ "wpforms": {
+  "69701": {
+   "required": [
+    "wpforms[fields][5]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "text",
+     "label": "Full Name"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "70058": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "GDPR Consent"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "70091": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/the-banking-edge/cx-framework-for-wealth-management"
+  },
+  "70097": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/the-banking-edge/cx-framework-for-wealth-management"
+  },
+  "70348": {
+   "required": [
+    "wpforms[fields][1][first]",
+    "wpforms[fields][1][last]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "name",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "6": {
+     "type": "file-upload",
+     "label": "Upload Document"
+    },
+    "7": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "9": {
+     "type": "content",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "250727": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/author/eshwar"
+  },
+  "250897": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "252153": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "252348": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    },
+    "12": {
+     "type": "content",
+     "label": ""
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "252501": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][1]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][12]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Organization"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "12": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "16": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "253160": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "253857": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "255215": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "256305": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][12]",
+    "wpforms[fields][6]",
+    "wpforms[fields][8]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "5": {
+     "type": "radio",
+     "label": "Type of Inquiry"
+    },
+    "6": {
+     "type": "textarea",
+     "label": "Comment"
+    },
+    "8": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "layout",
+     "label": ""
+    },
+    "12": {
+     "type": "phone",
+     "label": "Phone Number"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    },
+    "14": {
+     "type": "hidden",
+     "label": ""
+    },
+    "15": {
+     "type": "hidden",
+     "label": ""
+    },
+    "16": {
+     "type": "hidden",
+     "label": ""
+    },
+    "17": {
+     "type": "hidden",
+     "label": ""
+    },
+    "18": {
+     "type": "hidden",
+     "label": ""
+    },
+    "19": {
+     "type": "hidden",
+     "label": ""
+    },
+    "20": {
+     "type": "hidden",
+     "label": ""
+    },
+    "21": {
+     "type": "hidden",
+     "label": ""
+    },
+    "22": {
+     "type": "hidden",
+     "label": ""
+    },
+    "23": {
+     "type": "hidden",
+     "label": ""
+    },
+    "24": {
+     "type": "hidden",
+     "label": ""
+    },
+    "25": {
+     "type": "hidden",
+     "label": ""
+    },
+    "26": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/reach-us"
+  },
+  "256307": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][9]",
+    "wpforms[fields][7]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Company"
+    },
+    "4": {
+     "type": "text",
+     "label": "Job Title"
+    },
+    "7": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "content",
+     "label": ""
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/case-studies/2x-faster-delivery-with-it-tech-support-for-environment-management"
+  },
+  "256313": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][9]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Company"
+    },
+    "4": {
+     "type": "text",
+     "label": "Job title"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "content",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/brochures/accelerating-banking-transformation-maverics-services-brochure"
+  },
+  "256315": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/digital-transformation-new"
+  },
+  "256319": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Company"
+    },
+    "4": {
+     "type": "text",
+     "label": "Job Title"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "content",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/webinar/accelerating-temenos-transact-upgrade-webinar-recording"
+  },
+  "256321": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][5]",
+    "wpforms[fields][9]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "First Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Last Name"
+    },
+    "3": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "4": {
+     "type": "text",
+     "label": "Job Title"
+    },
+    "5": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "7": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "8": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "11": {
+     "type": "layout",
+     "label": ""
+    },
+    "12": {
+     "type": "layout",
+     "label": ""
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/iqe-mobile"
+  },
+  "256329": {
+   "required": [
+    "wpforms[fields][2][first]",
+    "wpforms[fields][2][last]",
+    "wpforms[fields][1]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email"
+    },
+    "2": {
+     "type": "name",
+     "label": "Name"
+    },
+    "4": {
+     "type": "hidden",
+     "label": ""
+    },
+    "5": {
+     "type": "content",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "256331": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][12]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Company"
+    },
+    "4": {
+     "type": "text",
+     "label": "Job title"
+    },
+    "8": {
+     "type": "content",
+     "label": ""
+    },
+    "12": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "13": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "14": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/infographic/accelerate-to-100-psd2-compliance-in-just-12-weeks"
+  },
+  "256353": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]",
+    "wpforms[fields][7]",
+    "wpforms_256353_8",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Phone"
+    },
+    "4": {
+     "type": "text",
+     "label": "Current Location"
+    },
+    "5": {
+     "type": "text",
+     "label": "Skill Sets"
+    },
+    "6": {
+     "type": "number",
+     "label": "Years of Experience"
+    },
+    "7": {
+     "type": "text",
+     "label": "Current salary"
+    },
+    "8": {
+     "type": "file-upload",
+     "label": "Upload Resume"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "layout",
+     "label": ""
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "256355": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Email"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "5": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/regulatory-compliance-landscape-study"
+  },
+  "256549": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-core-transformation"
+  },
+  "258081": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "name",
+     "label": "Company Name"
+    },
+    "4": {
+     "type": "name",
+     "label": "Country"
+    },
+    "5": {
+     "type": "name",
+     "label": "Designation"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "286993": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-cob-automation"
+  },
+  "286995": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-qe-services"
+  },
+  "286997": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-migration"
+  },
+  "286999": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-support-services"
+  },
+  "287001": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-customize-services"
+  },
+  "287003": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-upgrade-services"
+  },
+  "287005": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/temenos-implementation-services"
+  },
+  "287007": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/voice-of-customer-analytics-lens"
+  },
+  "287009": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/maveric-code-integrity-assistant"
+  },
+  "287011": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/assurehawk-for-scoping-release-comparison"
+  },
+  "287013": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/iqe-optiq"
+  },
+  "287015": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/iqe-rapidtest"
+  },
+  "287017": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/iqe-lighthouse"
+  },
+  "287019": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][5]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/iqe-deep"
+  },
+  "287021": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][3]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "email",
+     "label": "Email Id"
+    },
+    "4": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "5": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/iqe-snapi"
+  },
+  "287023": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/data-migration"
+  },
+  "287027": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/intelligent-quality-engineering"
+  },
+  "287029": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/assurance"
+  },
+  "287031": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/data-for-digital-solution"
+  },
+  "287033": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-rpa"
+  },
+  "287035": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-virtual-assistants"
+  },
+  "287037": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-mobile"
+  },
+  "287039": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-testing"
+  },
+  "287041": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-customer-data-management"
+  },
+  "287043": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-loyalty-management"
+  },
+  "287045": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-implementation"
+  },
+  "287047": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-upgrade"
+  },
+  "287049": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services/oracle-siebel-ui-services"
+  },
+  "287051": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/siebel-crm-services"
+  },
+  "287053": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/modern-application-management-services"
+  },
+  "287055": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][1]",
+    "wpforms[fields][6]",
+    "wpforms[fields][8]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "7": {
+     "type": "layout",
+     "label": ""
+    },
+    "8": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "9": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/ai-centers-of-excellence-financial-services"
+  },
+  "287057": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][1]",
+    "wpforms[fields][6]",
+    "wpforms[fields][8]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "7": {
+     "type": "layout",
+     "label": ""
+    },
+    "8": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "9": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/ai-banking-operations-transformation"
+  },
+  "287059": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][1]",
+    "wpforms[fields][6]",
+    "wpforms[fields][8]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "7": {
+     "type": "layout",
+     "label": ""
+    },
+    "8": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "9": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/ai-tech-transformation-services"
+  },
+  "287061": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "287063": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "12": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "287065": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][12]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "12": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "287067": {
+   "required": [
+    "wpforms[fields][5]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "text",
+     "label": "Full Name"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "287069": {
+   "required": [
+    "wpforms[fields][5]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "text",
+     "label": "Full Name"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "287071": {
+   "required": [
+    "wpforms[fields][5]",
+    "wpforms[fields][4]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "text",
+     "label": "Full Name"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "289342": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "289365": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]",
+    "wpforms[fields][7]"
+   ],
+   "emails": [
+    "wpforms[fields][2]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "email",
+     "label": "Business Email"
+    },
+    "3": {
+     "type": "text",
+     "label": "Company"
+    },
+    "4": {
+     "type": "text",
+     "label": "Job Title"
+    },
+    "7": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "content",
+     "label": ""
+    },
+    "12": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "14": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/whitepapers/5-factors-for-successful-digital-transformation"
+  },
+  "289635": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile (Optional)"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/data-fueled-omni-channel-strategy"
+  },
+  "290416": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290436": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290447": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290454": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290463": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290474": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290558": {
+   "required": [
+    "wpforms[fields][0]",
+    "wpforms[fields][5]",
+    "wpforms[fields][7]",
+    "wpforms[fields][8]",
+    "wpforms[fields][11]",
+    "wpforms[fields][9]"
+   ],
+   "emails": [
+    "wpforms[fields][5]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "5": {
+     "type": "email",
+     "label": "Email"
+    },
+    "7": {
+     "type": "text",
+     "label": "Company"
+    },
+    "8": {
+     "type": "text",
+     "label": "Designation"
+    },
+    "9": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "11": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "13": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/Digital-operations"
+  },
+  "290601": {
+   "required": [
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][4]",
+    "wpforms[fields][5]",
+    "wpforms[fields][3]",
+    "wpforms[fields][6]"
+   ],
+   "emails": [
+    "wpforms[fields][4]"
+   ],
+   "fields": {
+    "1": {
+     "type": "text",
+     "label": "Name"
+    },
+    "2": {
+     "type": "text",
+     "label": "Company Name"
+    },
+    "3": {
+     "type": "textarea",
+     "label": "Brief Description"
+    },
+    "4": {
+     "type": "email",
+     "label": "Email"
+    },
+    "5": {
+     "type": "phone",
+     "label": "Mobile"
+    },
+    "6": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "layout",
+     "label": ""
+    },
+    "10": {
+     "type": "hidden",
+     "label": ""
+    }
+   },
+   "page": "/data-validation-automation"
+  },
+  "291590": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/ai-at-the-core"
+  },
+  "291643": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/automated-banking-test-design-solution"
+  },
+  "291651": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/banking"
+  },
+  "291689": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/pragmatic-outcome-driven-approach"
+  },
+  "291707": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/principles-engineering-trust-for-ai-in-banking"
+  },
+  "291739": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/t-rex"
+  },
+  "291760": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/dsprawl"
+  },
+  "291782": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/agent-assist-solution"
+  },
+  "291793": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/ai-native-sdlc-solution"
+  },
+  "291808": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/application-rationalization-modernization"
+  },
+  "293742": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/about-us"
+  },
+  "294578": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/customer-experience"
+  },
+  "294612": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/modernized-real-time-systems-ai"
+  },
+  "294632": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/re-engineering-operations-with-ai"
+  },
+  "294641": {
+   "required": [
+    "wpforms[fields][11]",
+    "wpforms[fields][12]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][1]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "1": {
+     "type": "email",
+     "label": "Email Address"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Write to us"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    },
+    "10": {
+     "type": "layout",
+     "label": ""
+    },
+    "11": {
+     "type": "name",
+     "label": "First Name"
+    },
+    "12": {
+     "type": "name",
+     "label": "Last Name"
+    }
+   },
+   "page": "/regulatory-compliance"
+  },
+  "295262": {
+   "required": [
+    "wpforms[fields][0][first]",
+    "wpforms[fields][0][last]",
+    "wpforms[fields][1]",
+    "wpforms[fields][7]",
+    "wpforms[fields][9]",
+    "wpforms[fields][2]",
+    "wpforms[fields][3]"
+   ],
+   "emails": [
+    "wpforms[fields][1]"
+   ],
+   "fields": {
+    "0": {
+     "type": "name",
+     "label": "Name"
+    },
+    "1": {
+     "type": "email",
+     "label": "Company Email"
+    },
+    "2": {
+     "type": "textarea",
+     "label": "Message"
+    },
+    "3": {
+     "type": "checkbox",
+     "label": "Privacy Policy"
+    },
+    "6": {
+     "type": "hidden",
+     "label": ""
+    },
+    "7": {
+     "type": "text",
+     "label": "Organization"
+    },
+    "8": {
+     "type": "layout",
+     "label": ""
+    },
+    "9": {
+     "type": "phone",
+     "label": "Phone"
+    }
+   },
+   "page": "/fraud-sight"
+  }
+ }
+}

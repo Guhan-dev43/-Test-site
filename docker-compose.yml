@@ -1,0 +1,32 @@
+# PostgreSQL for the Maveric site rebuild: stores every form submission so Zycato can
+# scan it as a Data Source (see docs/ZYCATO_DATA_SOURCE.md).
+#
+#   docker compose up -d --wait
+#   npm start            # the site, http://localhost:3100
+#
+# All data in this database is synthetic or entered by you while testing.
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: maveric-site-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: maveric_site
+      POSTGRES_USER: maveric_app
+      POSTGRES_PASSWORD: ${MAVERIC_DB_APP_PASSWORD:-maveric_demo_app}
+      MAVERIC_DISCOVERY_PASSWORD: ${MAVERIC_DB_DISCOVERY_PASSWORD:-maveric_demo_discovery}
+    ports:
+      # localhost only. A Zycato app running in Docker reaches it over a shared network
+      # (docker network connect zycato-local_default maveric-site-db), see the doc.
+      - "127.0.0.1:${MAVERIC_DB_PORT:-54330}:5432"
+    volumes:
+      - maveric-site-db-data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U maveric_app -d maveric_site"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  maveric-site-db-data:
