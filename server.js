@@ -37,6 +37,37 @@ function save(kind, body, req) {
 
 require("./forms")(app, multer(), save);
 
+// ---- First-party cookies of the original site (analytics / marketing), set as on the live site.
+// Values are random but use each tool's real format. Third-party cookies (doubleclick, bing,
+// clarity.ms, google.com, getnitropack.com) belong to other domains and cannot be set from here. ----
+const crypto = require('crypto');
+const rnd = (n) => crypto.randomInt(10 ** (n - 1), 10 ** n);
+const uuid = () => crypto.randomUUID();
+const DAY = 864e5;
+const TRACKING_COOKIES = [
+  // [name, maxAge in days (0 = session), value factory]
+  ['_ga', 400, () => `GA1.1.${rnd(9)}.${Math.floor(Date.now() / 1000)}`],
+  ['_ga_2GJZTVFVSR', 400, () => `GS2.1.s${Math.floor(Date.now() / 1000)}$o1$g0$t${Math.floor(Date.now() / 1000)}$j60$l0$h0`],
+  ['_gcl_au', 90, () => `1.1.${rnd(9)}.${Math.floor(Date.now() / 1000)}`],
+  ['_clck', 365, () => `${crypto.randomBytes(4).toString('hex').slice(0, 6)}|2|g1k|0|${rnd(4)}`],
+  ['_clsk', 1, () => `${crypto.randomBytes(3).toString('hex')}|${Date.now()}|1|1|${'z.clarity.ms/collect'}`],
+  ['_fuid', 400, () => Buffer.from(uuid()).toString('base64').replace(/=+$/, '')],
+  ['ajs_anonymous_id', 365, () => uuid()],
+  ['ajs_user_id', 365, () => uuid()],
+  ['ajs_group_id', 365, () => uuid()],
+];
+app.use((req, res, next) => {
+  if (req.method === 'GET' && (req.path === '/' || req.path.endsWith('.html') || !path.extname(req.path))) {
+    for (const [name, days, make] of TRACKING_COOKIES) {
+      if (req.cookies[name]) continue;
+      const opts = { sameSite: 'Lax', path: '/' };
+      if (days) opts.maxAge = days * DAY;
+      res.cookie(name, make(), opts);
+    }
+  }
+  next();
+});
+
 // ---- Consent cookie (replaces the CookieYes remote call) ----
 app.post('/api/consent', (req, res) => {
   const { analytics = false, functional = false, performance = false, advertisement = false } = req.body || {};
