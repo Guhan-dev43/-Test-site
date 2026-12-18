@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "start": "node server.js",
+    "setup": "node tools/setup.js",
     "seed": "node tools/seed-db.js",
     "db:up": "docker compose up -d --wait"
   },

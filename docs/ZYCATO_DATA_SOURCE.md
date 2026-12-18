@@ -12,6 +12,7 @@ companies, and documentation IP ranges. Anything you type into a form while test
 ```bash
 cd ~/zycato/maveric-site
 npm install
+npm run setup                   # first time only: downloads the site and builds dist/ (about 2 GB, takes a while)
 docker compose up -d --wait      # PostgreSQL on 127.0.0.1:54330, container "maveric-site-db"
 npm run seed                     # 300 synthetic leads (add -- --reset to wipe and reseed)
 npm start                        # the site on http://localhost:3100
@@ -89,7 +90,7 @@ the database, then removes its test rows.
 
 ## Static build
 
-`npm start` serves `dist/` (a clean static copy of the capture) when it exists, otherwise `mirror/`.
+The site files are not in git (about 2 GB). A fresh clone runs `npm run setup` once, which downloads the pages and images from maveric-systems.com and builds `dist/`. `npm start` serves `dist/` (a clean static copy of the capture) when it exists, otherwise `mirror/`.
 
 ```bash
 node tools/build-static.js      # mirror/ -> dist/ (hardlinks assets, strips WordPress/NitroPack leftovers)

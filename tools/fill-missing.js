@@ -1,11 +1,17 @@
 // Downloads site assets that pages reference but the capture lacks (listed by tools/build-static.js
 // in dist-missing.json) from the original site into mirror/, once. Then rebuild with build-static.
-// Usage: node tools/fill-missing.js
+// Also fetches every path listed in tools/asset-manifest.txt (assets that scripts load at runtime and
+// that a static scan of the pages cannot find). Optional argument: a different manifest file.
+// Usage: node tools/fill-missing.js [manifest.txt]
 const fs = require('fs');
 const path = require('path');
 const SITE = path.join(__dirname, '..', 'mirror', 'maveric-systems.com');
-const missing = Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'dist-missing.json'), 'utf8')))
-  .filter((r) => /^\/(wp-content|wp-includes|temenos)\/.+\.[a-z0-9]{2,5}$/i.test(r));
+const MISSING_JSON = path.join(__dirname, '..', 'dist-missing.json');
+const fromScan = fs.existsSync(MISSING_JSON) ? Object.keys(JSON.parse(fs.readFileSync(MISSING_JSON, 'utf8'))) : [];
+const manifestFile = process.argv[2] || path.join(__dirname, 'asset-manifest.txt');
+const fromManifest = fs.existsSync(manifestFile) ? fs.readFileSync(manifestFile, 'utf8').split('\n').filter(Boolean) : [];
+const missing = [...new Set([...fromScan, ...fromManifest])]
+  .filter((r) => /^\/(wp-content|wp-includes|temenos|SuccessStoriesPDF)\/.+\.[a-z0-9]{2,5}$/i.test(r));
 let i = 0, got = 0, fail = [];
 async function one(r) {
   const file = path.join(SITE, decodeURIComponent(r));

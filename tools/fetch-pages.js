@@ -49,6 +49,7 @@ const toPath = (u) => {
     }
   }
   // maps added while iterating the Set are visited too (Set iteration is live)
+  queue.unshift('/'); // the home page is not in the sitemaps; 'seen' already holds it so add() would skip it
   console.log(`seeded ${queue.length} pages from ${maps.size} sitemaps`);
 
   let done = 0, saved = 0, failed = 0, active = 0;

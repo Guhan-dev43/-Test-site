@@ -126,7 +126,8 @@ app.use((req, res, next) => (REDIRECTS[req.path.replace(/\/?$/, '/')] ? res.redi
 // Listed before the mirror so a crawl/localize run can never overwrite them.
 app.use(express.static(path.join(__dirname, 'static'), { extensions: ['html'], index: false }));
 app.use(express.static(ROOT,{ extensions: ['html'], index: 'index.html' }));
-app.use((req, res) => res.status(404).send('Not found'));
+app.use((req, res) => res.status(404).send(
+  fs.existsSync(path.join(ROOT, 'index.html')) ? 'Not found' : 'Site files are not built yet. Run "npm run setup" in the maveric-site folder, then restart.'));
 
 // Malformed/empty multipart beacons from the form plugins must not surface as 500s
 app.use((err, req, res, next) => {
