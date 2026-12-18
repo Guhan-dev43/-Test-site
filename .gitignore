@@ -6,3 +6,5 @@ mirror.orig/
 data/submissions.jsonl
 crawl*.log
 server.log
+dist/
+dist-missing.json

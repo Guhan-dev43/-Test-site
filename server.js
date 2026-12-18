@@ -8,7 +8,7 @@ const multer = require('multer');
 const cookieParser = require('cookie-parser');
 
 const PORT = process.env.PORT || 3100; // 3000 is commonly taken by other local dev servers
-const ROOT = path.join(__dirname, 'mirror', 'maveric-systems.com');
+const { ROOT, useDist } = require('./site-root');
 const DATA = path.join(__dirname, 'data');
 fs.mkdirSync(DATA, { recursive: true });
 
@@ -92,7 +92,7 @@ app.post('/', upload.none(), (req, res) => res.json({ success: true }));
 // ---- Pull-through cache: assets missing from the capture are fetched once from the
 // original site and saved under mirror/ so later requests are served locally. ----
 const ORIGIN = 'https://maveric-systems.com';
-const PULL = process.env.PULL_THROUGH !== '0';
+const PULL = process.env.PULL_THROUGH === '1'; // off by default: dist/ is self-contained
 const inflight = new Map();
 app.use(async (req, res, next) => {
   if (!PULL || req.method !== 'GET') return next();
@@ -117,7 +117,14 @@ app.use(async (req, res, next) => {
 });
 
 // ---- Static site ----
-app.use('/_ext', express.static(path.join(__dirname, 'mirror', '_ext')));
+if (!useDist) app.use('/_ext', express.static(path.join(__dirname, 'mirror', '_ext')));
+
+// Old WordPress URLs that the original site 301-redirected (written by tools/build-static.js)
+const REDIRECTS = fs.existsSync(path.join(__dirname, 'redirects.json')) ? require('./redirects.json') : {};
+app.use((req, res, next) => (REDIRECTS[req.path.replace(/\/?$/, '/')] ? res.redirect(301, REDIRECTS[req.path.replace(/\/?$/, '/')]) : next()));
+// Hand-built pages (not part of the crawl): tracked in static/, served at /<name> or /<name>.html.
+// Listed before the mirror so a crawl/localize run can never overwrite them.
+app.use(express.static(path.join(__dirname, 'static'), { extensions: ['html'], index: false }));
 app.use(express.static(ROOT,{ extensions: ['html'], index: 'index.html' }));
 app.use((req, res) => res.status(404).send('Not found'));
 

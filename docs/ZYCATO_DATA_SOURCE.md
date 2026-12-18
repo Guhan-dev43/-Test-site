@@ -86,3 +86,16 @@ the database, then removes its test rows.
 - Uploaded files are not stored: only file name and size are kept in `form_submissions.attachments`.
 - Nothing is emailed or sent to any third party. The original site's analytics, CRM and reCAPTCHA calls are removed.
 - The database port is bound to localhost only. The Docker network link is what lets Zycato's containers reach it.
+
+## Static build
+
+`npm start` serves `dist/` (a clean static copy of the capture) when it exists, otherwise `mirror/`.
+
+```bash
+node tools/build-static.js      # mirror/ -> dist/ (hardlinks assets, strips WordPress/NitroPack leftovers)
+node tools/fill-missing.js      # one-time: fetch assets the capture lacks, then rebuild
+```
+
+`dist/` is plain HTML/CSS/JS and can be hosted on any static host (it includes a `_redirects` file).
+Only the form endpoints (`/wp-json/contact-form-7/...`, `/wp-admin/admin-ajax.php`, WPForms posts) need the Node server.
+Hand-built pages in `static/` are copied into `dist/` by the build.

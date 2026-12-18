@@ -142,7 +142,7 @@ module.exports = function mountForms(app, upload, save) {
   });
 
   // Serve a page with the WPForms confirmation / error injected after a non-AJAX submit
-  const ROOT = path.join(__dirname, 'mirror', 'maveric-systems.com');
+  const { ROOT } = require('./site-root');
   app.get(/^\/(?!wp-|api\/)/, (req, res, next) => {
     const ok = req.query.wpforms_ok, err = req.query.wpforms_err;
     if (!/^\d+$/.test(String(ok || err || ''))) return next();
